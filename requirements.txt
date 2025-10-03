@@ -1,0 +1,3 @@
+# This repository is now a C#/.NET project.
+# .NET 9 SDK is required to build and run the C# project.
+# No Python dependencies.

@@ -1,0 +1,14 @@
+c:\dev\ai-lab\ai-test-lab\csharp-cli\obj\Debug\net9.0\CSharpEcho.GeneratedMSBuildEditorConfig.editorconfig
+c:\dev\ai-lab\ai-test-lab\csharp-cli\obj\Debug\net9.0\CSharpEcho.AssemblyInfoInputs.cache
+c:\dev\ai-lab\ai-test-lab\csharp-cli\obj\Debug\net9.0\CSharpEcho.AssemblyInfo.cs
+c:\dev\ai-lab\ai-test-lab\csharp-cli\obj\Debug\net9.0\CSharpEcho.csproj.CoreCompileInputs.cache
+c:\dev\ai-lab\ai-test-lab\csharp-cli\bin\Debug\net9.0\CSharpEcho.exe
+c:\dev\ai-lab\ai-test-lab\csharp-cli\bin\Debug\net9.0\CSharpEcho.deps.json
+c:\dev\ai-lab\ai-test-lab\csharp-cli\bin\Debug\net9.0\CSharpEcho.runtimeconfig.json
+c:\dev\ai-lab\ai-test-lab\csharp-cli\bin\Debug\net9.0\CSharpEcho.dll
+c:\dev\ai-lab\ai-test-lab\csharp-cli\bin\Debug\net9.0\CSharpEcho.pdb
+c:\dev\ai-lab\ai-test-lab\csharp-cli\obj\Debug\net9.0\CSharpEcho.dll
+c:\dev\ai-lab\ai-test-lab\csharp-cli\obj\Debug\net9.0\refint\CSharpEcho.dll
+c:\dev\ai-lab\ai-test-lab\csharp-cli\obj\Debug\net9.0\CSharpEcho.pdb
+c:\dev\ai-lab\ai-test-lab\csharp-cli\obj\Debug\net9.0\CSharpEcho.genruntimeconfig.cache
+c:\dev\ai-lab\ai-test-lab\csharp-cli\obj\Debug\net9.0\ref\CSharpEcho.dll
